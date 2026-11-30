@@ -1,22 +1,24 @@
 ---
-steward: null
+steward: sadowf
 areas:
   product:
-    owner: null
+    owner: sadowf
     backup: null
   domain:
-    owner: null
+    owner: sadowf
     backup: null
   research:
-    owner: null
+    owner: sadowf
     backup: null
   maintenance:
-    owner: null
+    owner: sadowf
     backup: null
 ---
 # Ownership
 
 Assign a `steward` before adding knowledge or project pages. For each area in use, assign an `owner` and a different `backup`. Use real GitHub logins when mapping these responsibilities to [CODEOWNERS](../.github/CODEOWNERS). A file does not grant repository access.
+
+**Current state (solo setup):** `sadowf` is the steward and owner of all areas. No backup has been named, so no one other than the author is available to review; review stays pending until the steward assigns a backup. The write access of `sadowf` and CODEOWNERS activation are not yet verified, so [CODEOWNERS](../.github/CODEOWNERS) is unchanged.
 
 | Area | Typical content |
 | --- | --- |

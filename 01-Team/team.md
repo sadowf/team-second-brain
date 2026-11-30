@@ -3,13 +3,14 @@ working_language: en
 ---
 # Team profile
 
-Complete this profile with `team-init`. Update it when the team's scope changes.
+Source: fictional case brief "DoRoboty.ai: brief firmy" for AIPH 3, state as of 1 October 2026 (data closed 30 September). Facts below come from that brief; items marked **Assumption** or **Open** are not confirmed.
 
-- **Team and product:** What we build.
-- **Audience:** Who we serve and what they need to do.
-- **Outcomes:** How we recognize useful progress.
-- **Scope:** Responsibilities, dependencies and constraints.
-- **Tools and sources:** Where tasks, data and authoritative documents live.
+- **Team and product:** A product discovery effort for DoRoboty.ai, a Polish job portal for people working with AI. Candidates create a free profile and apply; employers buy 30-day listings, publication packs or time-limited "No Limit" access (using another listing from a pack already bought is not a new purchase). The portal has three categories: Build (building AI solutions, integrations, code, maintenance), Apply (applying AI at work and changing processes) and Lead (leading AI initiatives, priorities, budget, cross-team work). The categories are broad, so two listings in one category can describe different work. Existing features: Match Score (`dr-match-1`, an LLM-based 0-100 text-fit score weighted skills 35%, tasks 30%, experience level 20%, working conditions 15%; not a hiring probability or an independent skills test) and writing assistants for listings and applications, live since 1 June 2026.
+- **Audience:** Candidates (free profile, apply to listings) and employers (Polish companies and foreign companies recruiting in Poland; buy listings, packs or No Limit access). Employers' repurchase is the focus of the current goal.
+- **Outcomes:** The CEO's goal is to raise employer repurchase within 90 days from 30% to 60%. The 60% is a target, not a promise or the result of a working feature. Candidates and applications grew (6,000 active candidates and 9,000 applications in Nov 2025; 12,000 and 18,000 in May 2026, dashboard figures) while monthly net revenue stayed at about PLN 420,000 from June to September 2026. Any solution must relate to the CEO's goal, and the team must state how that link will be checked. Securing funding is the company's intent, not an outcome of this work.
+- **Scope:** Discover why interest in the portal does not turn into further business growth, choose a problem worth solving and decide what to build. Deliverables: an Opportunity Solution Tree canvas and a working prototype. The role may challenge earlier assumptions of the CEO (Andrzej) and the PM (Dżasta). Constraints: the company sees publications, applications, invitations, replies and the employer's recorded result of the first interview (continue or reject). It does not see later hiring decisions or the quality of later work. Interview notes and accounts are the interviewees' perspective. A missing event in an export means no recorded observation, not proof that nothing happened outside the portal.
+- **Tools and sources:** The case brief (above) and attached CSV exports. **Open:** location of tasks and shared documents. **Caution:** the dashboard figures for active candidates and applications are not a full activity export in the attached CSVs. Dashboard before/after (May to June 2026): average Match Score 68.1 to 75.9; applications scoring at least 75: 30% to 65%; listings published with the assistant 0% to 70%; applications written with the assistant 0% to 65%. These coincide with the assistants' launch and do not establish cause.
+- **Open questions:** How the 30% repurchase baseline is calculated is not described in the brief. The brief does not say which product the team ultimately builds; that is decided after discovery.
 
 `working_language` sets the language of new team content, for example `en` or `pl`. It does not translate existing sources or change the private brain's language.
 
